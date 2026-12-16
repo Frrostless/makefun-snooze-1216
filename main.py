@@ -6,7 +6,7 @@ early is the irresponsible option.
 
 import os
 
-ENTRY = "My knees filed a grievance at 6:59 demanding nine minutes; management, me, settled out of court."
+ENTRY = "I booked nine minutes with the Sandman and he runs late; leaving at 7:00 would forfeit the deposit."
 
 
 def main() -> None:
