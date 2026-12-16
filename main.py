@@ -1,12 +1,14 @@
 """The Funniest One-Line Excuse for Hitting Snooze: one line, max 120 chars.
 
-Nine minutes treated as a booking with a deposit: getting up
-early is the irresponsible option.
+Final-window version: a renegotiated treaty with the alarm.
 """
 
 import os
 
-ENTRY = "I booked nine minutes with the Sandman and he runs late; leaving at 7:00 would forfeit the deposit."
+ENTRY = (
+    "The alarm and I renegotiated: it gets nine more minutes of "
+    "silence, I get to not be a person until 7:09."
+)
 
 
 def main() -> None:
